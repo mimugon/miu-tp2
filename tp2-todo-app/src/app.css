@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+/* AUTH */
+.auth-container {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.auth-container h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.auth-container h2 {
+  color: #666;
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+input:focus {
+  border-color: #6c63ff;
+}
+
+button {
+  padding: 12px;
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #5a52d5;
+}
+
+.error {
+  color: red;
+  margin-top: 12px;
+  font-size: 0.9rem;
+}
+
+.link-btn {
+  background: none;
+  color: #6c63ff;
+  padding: 0;
+  margin-left: 6px;
+  font-size: 0.95rem;
+  text-decoration: underline;
+}
+
+.link-btn:hover {
+  background: none;
+  color: #5a52d5;
+}
+
+/* TODO */
+.todo-container {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.todo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.todo-header h1 {
+  font-size: 1.8rem;
+}
+
+.logout-btn {
+  background: #ff6b6b;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+}
+
+.logout-btn:hover {
+  background: #e05555;
+}
+
+.add-task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.add-task-form input {
+  flex: 1;
+}
+
+.add-task-form button {
+  width: auto;
+  padding: 12px 20px;
+}
+
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.task-list li:hover {
+  background: #f0f0f0;
+}
+
+.task-list li span {
+  cursor: pointer;
+  flex: 1;
+}
+
+.task-list li.completed span {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.task-list li button {
+  background: none;
+  color: #ff6b6b;
+  padding: 4px 8px;
+  font-size: 1rem;
+}
+
+.task-list li button:hover {
+  background: none;
+  color: #e05555;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 20px auto;
+  }
+
+  .todo-container, .auth-container {
+    padding: 24px;
+  }
+}
